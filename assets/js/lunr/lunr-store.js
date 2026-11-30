@@ -118,4 +118,16 @@ var store = [{
         "tags": [],
         "url": "/2026/09/10/Conext.html",
         "teaser": null
+      },{
+        "title": "Invited to the PACMNet (CoNEXT) 2027 program committee",
+        "excerpt":"Looking forward to review exciting system and networking research.  ","categories": [],
+        "tags": [],
+        "url": "/2026/11/27/Conext-PC.html",
+        "teaser": null
+      },{
+        "title": "Our MCCL paper explained in a new blog post",
+        "excerpt":"Our student, Michele Ferrero, wrote a blog post about our work on measurement-based collective communication: “Your GPS reroutes around traffic jams. Your AI training should too.” The post uses a simple analogy to explain the core idea behind MCCL. Your GPS does not plan a route once and hope for...","categories": [],
+        "tags": [],
+        "url": "/2026/11/30/MCCL-blog.html",
+        "teaser": null
       }]
