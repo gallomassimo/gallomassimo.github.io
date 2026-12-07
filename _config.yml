@@ -16,19 +16,20 @@
 title: "c[_]"
 email:
 description: >- # this means to ignore newlines until "baseurl:"
-  Massimo Gallo is a Principal Engineer at Huawei Technologies Co.,Ltd in Paris since 2019. 
-  He obtained the Ph.D. in Networks and computer science from Telecom ParisTech, Paris, France 
-  in 2012, performing his graduate research at Orange Labs, France Telecom, Paris, France. He 
-  spent six years as a researcher at BellLabs, Nokia working on Information Centric Networking 
-  and High-speed packet processing. His work has been published in several top tier international 
-  conferences (e.g., IEEE ICNP, Usenix ATC, ACM CoNEXT) and journals (e.g., Transaction on 
-  Networking) and led to several patents. His main research interests are on the performance 
-  evaluation, simulation, design and experimentation on networked systems with particular focus on 
-  Programmable networks, Traffic generation, and Network Monitoring.
+  Massimo Gallo is currently a Principal Researcher and Team Leader at Huawei in Paris, 
+  where he leads research on distributed systems and network observability. His team works on 
+  the scalability challenges of large language models and on lightweight machine-learning models 
+  for in-network deployments. Across his career, his goal has been to build efficient systems, 
+  drive industrial innovation, and translate frontier networking research into real-world deployments. 
+  Before Huawei, he worked at Nokia Bell Labs, INRIA/Alcatel-Lucent, and France Telecom R&D. His 
+  work has produced numerous patents and  publications at top-tier venues such as USENIX ATC, IEEE ICNP, 
+  and ACM CoNEXT, along with open-source software with lasting impact.
 twitter_username: username
 github_username: username
 minimal_mistakes_skin: "air"
 search: true
+url: "https://gallomassimo.github.io"
+github: false
 
 # Build settings
 markdown: kramdown
@@ -79,10 +80,11 @@ plugins:
 plugins_dir: ['_plugins']
 
 author:
-  name   : " "
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Principal researcher at Huawei, Paris"
-  email  : "massimo.gallo@huawei.com"
+  name        : "Massimo Gallo"
+  avatar      : "/assets/images/bio-photo.jpg"
+  bio         : "Principal Researcher & Team Leader"
+  location    : "Huawei Paris"
+  email       : "massimo.gallo@huawei.com"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"

@@ -6,6 +6,45 @@
   <script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 {% endif %}
 
+<script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('theme-toggle');
+    if (!toggle) return;
+
+    function currentTheme() {
+      return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    }
+
+    function render() {
+      var isDark = currentTheme() === 'dark';
+      toggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      var icon = toggle.querySelector('i');
+      if (icon) icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+    }
+
+    render();
+
+    toggle.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    if (media) {
+      var sync = function (event) {
+        try { if (localStorage.getItem('theme')) return; } catch (e) {}
+        root.setAttribute('data-theme', event.matches ? 'dark' : 'light');
+        render();
+      };
+      if (media.addEventListener) media.addEventListener('change', sync);
+      else if (media.addListener) media.addListener(sync);
+    }
+  })();
+</script>
+
 {% if site.search == true or page.layout == "search" %}
   {%- assign search_provider = site.search_provider | default: "lunr" -%}
   {%- case search_provider -%}

@@ -3,64 +3,180 @@ permalink: /
 title: "Massimo Gallo"
 layout: single
 header:
-  overlay_image: /assets/images/cloud.png
+  overlay_image: /assets/images/header-banner.jpg
+  overlay_filter: 0.35
+  tagline: "Principal Researcher & Team Leader, Distributed Systems & Network Observability"
+  subtitle: "Networking for AI at Huawei, Paris"
 author_profile: true
-classes: wide
+classes: wide home
 search: true
 ---
+
+<div id="bio" class="section-anchor" aria-hidden="true"></div>
+### <i class="fas fa-address-card" style="color: #0760e6">  About</i>
+
+I am currently a Principal Researcher and Team Leader at Huawei in Paris, where I lead research on distributed systems and network observability. My team works on the scalability challenges of large language models and on lightweight machine-learning models for in-network deployments.
+
+Across my career, my goal has been to build efficient systems, drive industrial innovation, and translate frontier networking research into real-world deployments. Before Huawei, I worked at Nokia Bell Labs, INRIA/Alcatel-Lucent, and France Telecom R&D. This work has produced numerous patents and publications at top-tier venues such as USENIX ATC, IEEE ICNP, and ACM CoNEXT, along with open-source software with lasting impact.
+
 ### <i class="fas fa-newspaper" style="color: #0760e6">  News </i>
 
-<ul  style="list-style-type:none;">
+<ul class="news-list">
 {% for post in site.posts limit:5 %}
-  <li> <a href="{{ post.url }}"><b>{{ post.date | date: "%Y-%m" }}:</b> {{ post.title }}</a> </li>
+  <li class="news-item"><a href="{{ post.url }}"><span class="date-badge">{{ post.date | date: "%Y-%m" }}</span> <span class="news-title">{{ post.title }}</span></a></li>
 {% endfor %}
 </ul>
 
-### <i class="fas fa-address-card" style="color: #0760e6">  About</i>
-
-Next-generation computing and Artificial Intelligence create the greatest value when supported by robust, highly adaptable network infrastructure. Throughout my career, I have focused on building that foundation, working at the frontier of networking and computer science to design scalable systems that accelerate discovery and solve real-world bottlenecks. That mission drives my work in high-speed packet processing, distributed tracing, and optimizing the massive data-transfer demands of modern AI architectures.
-
-I am currently a Principal Researcher and Team Leader at Huawei in Paris, where I lead research initiatives focused on distributed systems and network monitoring. We work on advanced network observability, the scalability challenges of large language models, and lightweight AI models for in-network deployments.
-
-Across my career in research and engineering, my main goals have always been to build efficient systems, drive industrial innovation, and translate frontier networking research into real-world deployments. My work has resulted in numerous patents and publications across top-tier international venues, including USENIX ATC, IEEE ICNP, and ACM CoNEXT, as well as open-source software.
-
-### <i class="fas fa-briefcase" style="color: #0760e6">  Experience</i>
-
-* **2019 to \- Principal researcher and Team Leader, Huawei, Paris (FR).** Network monitoring (team leader since 2021); 
-* **2013 to 2019 Research Engineer, Nokia Bell Labs, Villarceaux (FR).** Network Protocol and system research (2017-2019); Secure Cloud Networking (2015-2017); Novel Networking Protocols and Paradigms (2013-2015)
-* **2013 Post-Doc Researcher,INRIA - Alcatel-Lucent Bell Labs, Villarceaux (FR).** Topic: Information Centric Networking (ICN) Supervisor: Dr. Giovanna Carofiglio
-* **2009 to 2012 Research Engineer, France Telecom R&D, Paris (FR).** Topic: Information Centric Networking (ICN) Supervisor: Dr. Luca Muscariello
-* **2008 to 2009 Research Intern, France Telecom R&D, Paris (FR).** Topic: peer-to-peer (P2P) Supervisor: Dr. Luca Muscariello
-* **2008 Research Intern, Istituto Superiore Mario Boella, Turin (IT).** Topic: peer-to-peer (P2P) Supervisor: Prof. Marco Mellia
-* **2006 Research Intern, CSP Piemonte, Turin (IT).** Topic: Mesh networks Supervisor: Prof. Claudio Casetti
-
+<div id="software" class="section-anchor" aria-hidden="true"></div>
 ### <i class="fas fa-code" style="color: #0760e6">  Software</i>
-* **[SimAI fork](https://github.com/NetMeasurements-Team/SimAI)** (C/C++) *Contributor, supervisor.* Distributed AI training/inference simulation. 
-* **[DUMBO](https://github.com/cpt-harlock/DUMBO)** (Rust) *Supervisor.* In-network ML classification for downstream task enhancement.
-* **[SPADA](https://github.com/cpt-harlock/SPADA)** (Rust) *Supervisor.* Telemetry data structure for sparse data.
-* **[FloWatcher-DPDK](https://github.com/ztz1989/FloWatcher-DPDK)** (C) *Supervisor.* Software traffic monitor for DPDK.
-* **[ClickNF](https://github.com/nokia/ClickNF)** (C/C++) *Contributor, supervisor.* Modular TCP implementation for click router.
- 
+
+<div class="software-grid">
+  <a class="software-card" href="https://github.com/NetMeasurements-Team/SimAI">
+    <div class="software-card__header">
+      <span class="software-card__title">SimAI fork</span>
+      <span class="software-card__lang">C/C++</span>
+    </div>
+    <span class="software-card__role">Contributor, supervisor</span>
+    <p class="software-card__desc">Distributed AI training/inference simulation.</p>
+  </a>
+  <a class="software-card" href="https://github.com/cpt-harlock/DUMBO">
+    <div class="software-card__header">
+      <span class="software-card__title">DUMBO</span>
+      <span class="software-card__lang">Rust</span>
+    </div>
+    <span class="software-card__role">Supervisor</span>
+    <p class="software-card__desc">In-network ML classification for downstream task enhancement.</p>
+  </a>
+  <a class="software-card" href="https://github.com/cpt-harlock/SPADA">
+    <div class="software-card__header">
+      <span class="software-card__title">SPADA</span>
+      <span class="software-card__lang">Rust</span>
+    </div>
+    <span class="software-card__role">Supervisor</span>
+    <p class="software-card__desc">Telemetry data structure for sparse data.</p>
+  </a>
+  <a class="software-card" href="https://github.com/ztz1989/FloWatcher-DPDK">
+    <div class="software-card__header">
+      <span class="software-card__title">FloWatcher-DPDK</span>
+      <span class="software-card__lang">C</span>
+    </div>
+    <span class="software-card__role">Supervisor</span>
+    <p class="software-card__desc">Software traffic monitor for DPDK.</p>
+  </a>
+  <a class="software-card" href="https://github.com/nokia/ClickNF">
+    <div class="software-card__header">
+      <span class="software-card__title">ClickNF</span>
+      <span class="software-card__lang">C/C++</span>
+    </div>
+    <span class="software-card__role">Contributor, supervisor</span>
+    <p class="software-card__desc">Modular TCP implementation for click router.</p>
+  </a>
+</div>
 
 ### <i class="fas fa-hand-holding" style="color: #0760e6">  Professional service</i>
 
-* **Program Committees**
-  * **Usenix ATC** - Annual Technical Conference (2025, 2024)
-  * **PACMNET** - Proceedings of the ACM on Networking - PACMNET, CoNEXT (2026)
-  * **IEEE/IFIP TMA** - Network Traffic Measurement and Analysis Conference (2026, 2024)
-  * **ACM CoNEXT INET4AI** Workshop (2026, 2025) 
-* **Journal Reviews**
-  * **IEEE Transaction on Networking**
-  * **IEEE Transactions on Network and Service Management**
-  * **Elsevier Computer Networks**
+<div class="service-grid">
+  <div class="service-card">
+    <h4 class="service-card__title">Program Committees</h4>
+    <ul class="service-card__list">
+      <li><strong>Usenix ATC</strong> — Annual Technical Conference (2025, 2024)</li>
+      <li><strong>PACMNET</strong> — Proceedings of the ACM on Networking, CoNEXT (2026)</li>
+      <li><strong>IEEE/IFIP TMA</strong> — Network Traffic Measurement and Analysis Conference (2026, 2024)</li>
+      <li><strong>ACM CoNEXT INET4AI</strong> Workshop (2026, 2025)</li>
+    </ul>
+  </div>
+  <div class="service-card">
+    <h4 class="service-card__title">Journal Reviews</h4>
+    <ul class="service-card__list">
+      <li><strong>IEEE Transactions on Networking</strong></li>
+      <li><strong>IEEE Transactions on Network and Service Management</strong></li>
+      <li><strong>Elsevier Computer Networks</strong></li>
+    </ul>
+  </div>
+</div>
 
+<div id="experience" class="section-anchor" aria-hidden="true"></div>
+### <i class="fas fa-briefcase" style="color: #0760e6">  Experience</i>
+
+<ul class="timeline-list">
+  <li class="timeline-item">
+    <span class="date-badge">2019–now</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Principal Researcher &amp; Team Leader, Huawei, Paris (FR)</p>
+      <p class="timeline-desc">Network monitoring; team leader since 2021.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2013–2019</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Research Engineer, Nokia Bell Labs, Villarceaux (FR)</p>
+      <p class="timeline-desc">Network protocol and system research (2017–2019); secure cloud networking (2015–2017); novel networking protocols and paradigms (2013–2015).</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2013</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Post-Doc Researcher, INRIA – Alcatel-Lucent Bell Labs, Villarceaux (FR)</p>
+      <p class="timeline-desc">Information-Centric Networking (ICN). Supervisor: Dr. Giovanna Carofiglio.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2009–2012</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Research Engineer, France Telecom R&amp;D, Paris (FR)</p>
+      <p class="timeline-desc">Information-Centric Networking (ICN). Supervisor: Dr. Luca Muscariello.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2008–2009</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Research Intern, France Telecom R&amp;D, Paris (FR)</p>
+      <p class="timeline-desc">Peer-to-peer (P2P). Supervisor: Dr. Luca Muscariello.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2008</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Research Intern, Istituto Superiore Mario Boella, Turin (IT)</p>
+      <p class="timeline-desc">Peer-to-peer (P2P). Supervisor: Prof. Marco Mellia.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2006</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Research Intern, CSP Piemonte, Turin (IT)</p>
+      <p class="timeline-desc">Mesh networks. Supervisor: Prof. Claudio Casetti.</p>
+    </div>
+  </li>
+</ul>
+
+<div id="education" class="section-anchor" aria-hidden="true"></div>
 ### <i class="fas fa-user-graduate" style="color: #0760e6">  Education</i>
 
-* **2009 to 2012 Ph.D., Telecom ParisTech, France, Networks and Computer Science.** Industrial - Ph.D through a CIFRE contract between Telecom ParisTech and Orange Labs. Advisor: Prof. Dario Rossi , Industrial Supervisor: Dr. Luca Muscariello. Dissertation: Traffic and Resource Management in Content-Centric Networks:
-Design and Evaluation"
-* **2006 to 2008 M.Sc., Politecnico di Torino, Italy, Computer and Communication networks** Advisor: Dr. Marco Mellia. Thesis: P2P-TV systems measurements
-* **2003 to 2006 B.Sc., Politecnico di Torino, Italy, Computer and Communication networks**
+<ul class="timeline-list">
+  <li class="timeline-item">
+    <span class="date-badge">2009–2012</span>
+    <div class="timeline-body">
+      <p class="timeline-title">Ph.D., Telecom ParisTech, France — Networks and Computer Science</p>
+      <p class="timeline-desc">Industrial Ph.D. through a CIFRE contract between Telecom ParisTech and Orange Labs. Advisor: Prof. Dario Rossi; Industrial Supervisor: Dr. Luca Muscariello. Dissertation: “Traffic and Resource Management in Content-Centric Networks: Design and Evaluation.”</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2006–2008</span>
+    <div class="timeline-body">
+      <p class="timeline-title">M.Sc., Politecnico di Torino, Italy — Computer and Communication Networks</p>
+      <p class="timeline-desc">Advisor: Dr. Marco Mellia. Thesis: P2P-TV systems measurements.</p>
+    </div>
+  </li>
+  <li class="timeline-item">
+    <span class="date-badge">2003–2006</span>
+    <div class="timeline-body">
+      <p class="timeline-title">B.Sc., Politecnico di Torino, Italy — Computer and Communication Networks</p>
+    </div>
+  </li>
+</ul>
 
+<div id="publications" class="section-anchor" aria-hidden="true"></div>
 ### <i class="fas fa-newspaper" style="color: #0760e6">  Publications</i>
 
 {% bibliography %}
