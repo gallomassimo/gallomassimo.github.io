@@ -10,10 +10,10 @@
     <meta charset="utf-8">
 
 <!-- begin _includes/seo.html --><title>Publications - c[_]</title>
-<meta name="description" content="Massimo Gallo is a Principal Engineer at Huawei Technologies Co.,Ltd in Paris since 2019.  He obtained the Ph.D. in Networks and computer science from Telecom ParisTech, Paris, France  in 2012, performing his graduate research at Orange Labs, France Telecom, Paris, France. He  spent six years as a researcher at BellLabs, Nokia working on Information Centric Networking  and High-speed packet processing. His work has been published in several top tier international  conferences (e.g., IEEE ICNP, Usenix ATC, ACM CoNEXT) and journals (e.g., Transaction on  Networking) and led to several patents. His main research interests are on the performance  evaluation, simulation, design and experimentation on networked systems with particular focus on  Programmable networks, Traffic generation, and Network Monitoring.">
+<meta name="description" content="Massimo Gallo is currently a Principal Researcher and Team Leader at Huawei in Paris,  where he leads research on distributed systems and network observability. His team works on  the scalability challenges of large language models and on lightweight machine-learning models  for in-network deployments. Across his career, his goal has been to build efficient systems,  drive industrial innovation, and translate frontier networking research into real-world deployments.  Before Huawei, he worked at Nokia Bell Labs, INRIA/Alcatel-Lucent, and France Telecom R&amp;D. His  work has produced numerous patents and  publications at top-tier venues such as USENIX ATC, IEEE ICNP,  and ACM CoNEXT, along with open-source software with lasting impact.">
 
 
-  <meta name="author" content=" ">
+  <meta name="author" content="Massimo Gallo">
   
 
 
@@ -21,13 +21,10 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="c[_]">
 <meta property="og:title" content="Publications">
-<meta property="og:url" content="/pubsearch/">
+<meta property="og:url" content="https://gallomassimo.github.io/pubsearch/">
 
 
-  <meta property="og:description" content="Massimo Gallo is a Principal Engineer at Huawei Technologies Co.,Ltd in Paris since 2019.  He obtained the Ph.D. in Networks and computer science from Telecom ParisTech, Paris, France  in 2012, performing his graduate research at Orange Labs, France Telecom, Paris, France. He  spent six years as a researcher at BellLabs, Nokia working on Information Centric Networking  and High-speed packet processing. His work has been published in several top tier international  conferences (e.g., IEEE ICNP, Usenix ATC, ACM CoNEXT) and journals (e.g., Transaction on  Networking) and led to several patents. His main research interests are on the performance  evaluation, simulation, design and experimentation on networked systems with particular focus on  Programmable networks, Traffic generation, and Network Monitoring.">
-
-
-
+  <meta property="og:description" content="Massimo Gallo is currently a Principal Researcher and Team Leader at Huawei in Paris,  where he leads research on distributed systems and network observability. His team works on  the scalability challenges of large language models and on lightweight machine-learning models  for in-network deployments. Across his career, his goal has been to build efficient systems,  drive industrial innovation, and translate frontier networking research into real-world deployments.  Before Huawei, he worked at Nokia Bell Labs, INRIA/Alcatel-Lucent, and France Telecom R&amp;D. His  work has produced numerous patents and  publications at top-tier venues such as USENIX ATC, IEEE ICNP,  and ACM CoNEXT, along with open-source software with lasting impact.">
 
 
 
@@ -37,7 +34,10 @@
 
 
 
-<link rel="canonical" href="/pubsearch/">
+
+
+
+<link rel="canonical" href="https://gallomassimo.github.io/pubsearch/">
 
 
 
@@ -48,7 +48,7 @@
     
       "@type": "Person",
       "name": null,
-      "url": "/"
+      "url": "https://gallomassimo.github.io/"
     
   }
 </script>
@@ -71,6 +71,18 @@
 
 <script>
   document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/g, '') + ' js ';
+</script>
+<script>
+  (function () {
+    try {
+      var stored = localStorage.getItem('theme');
+      if (stored !== 'dark' && stored !== 'light') stored = null;
+      var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', stored || (prefersDark ? 'dark' : 'light'));
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
 </script>
 
 <!-- For all browsers -->
@@ -120,12 +132,17 @@
             </li><li class="masthead__menu-item">
               <a href="/#bio">Bio</a>
             </li><li class="masthead__menu-item">
-              <a href="/#--experience">Experience</a>
+              <a href="/#news">News</a>
             </li><li class="masthead__menu-item">
-              <a href="/#--education">Education</a>
+              <a href="/#experience">Experience</a>
             </li><li class="masthead__menu-item">
-              <a href="/#--publications">Publications</a>
+              <a href="/#education">Education</a>
+            </li><li class="masthead__menu-item">
+              <a href="/#publications">Publications</a>
             </li></ul>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <i class="fas fa-moon" aria-hidden="true"></i>
+        </button>
         
         <button class="search__toggle" type="button">
           <span class="visually-hidden">Toggle search</span>
@@ -158,19 +175,23 @@
 
   
     <div class="author__avatar">
-      <a href="/">
-        <img src="/assets/images/bio-photo.jpg" alt=" " itemprop="image" class="u-photo">
+      <a href="https://gallomassimo.github.io/">
+        <img src="/assets/images/bio-photo.jpg" alt="Massimo Gallo" itemprop="image" class="u-photo">
       </a>
     </div>
   
 
+  
+    <p class="author__affiliation" itemprop="homeLocation">Huawei Paris</p>
+  
+
   <div class="author__content">
     <h3 class="author__name p-name" itemprop="name">
-      <a class="u-url" rel="me" href="/" itemprop="url"> </a>
+      <a class="u-url" rel="me" href="https://gallomassimo.github.io/" itemprop="url">Massimo Gallo</a>
     </h3>
     
       <div class="author__bio p-note" itemprop="description">
-        <p>Principal researcher at Huawei, Paris</p>
+        <p>Principal Researcher &amp; Team Leader</p>
 
       </div>
     
@@ -179,6 +200,10 @@
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse">Follow</button>
     <ul class="author__urls social-icons">
+      
+        <li itemprop="homeLocation" itemscope itemtype="https://schema.org/Place">
+          <i class="fas fa-fw fa-map-marker-alt" aria-hidden="true"></i> <span itemprop="name" class="p-locality">Huawei Paris</span>
+        </li>
       
 
       
@@ -285,7 +310,7 @@
       
         <header>
           <h1 id="page-title" class="page__title p-name" itemprop="headline">
-            <a href="/pubsearch/" class="u-url" itemprop="url">Publications
+            <a href="https://gallomassimo.github.io/pubsearch/" class="u-url" itemprop="url">Publications
 </a>
           </h1>
           
@@ -2500,6 +2525,45 @@
     
   <script src="/assets/js/main.min.js"></script>
 
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var toggle = document.getElementById('theme-toggle');
+    if (!toggle) return;
+
+    function currentTheme() {
+      return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+    }
+
+    function render() {
+      var isDark = currentTheme() === 'dark';
+      toggle.setAttribute('aria-pressed', isDark ? 'true' : 'false');
+      var icon = toggle.querySelector('i');
+      if (icon) icon.className = isDark ? 'fas fa-sun' : 'fas fa-moon';
+    }
+
+    render();
+
+    toggle.addEventListener('click', function () {
+      var next = currentTheme() === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      render();
+    });
+
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+    if (media) {
+      var sync = function (event) {
+        try { if (localStorage.getItem('theme')) return; } catch (e) {}
+        root.setAttribute('data-theme', event.matches ? 'dark' : 'light');
+        render();
+      };
+      if (media.addEventListener) media.addEventListener('change', sync);
+      else if (media.addListener) media.addListener(sync);
+    }
+  })();
+</script>
 
 <!-- Including InstantSearch.js library and styling -->
 <script src="https://cdn.jsdelivr.net/npm/instantsearch.js@2.3.3/dist/instantsearch.min.js"></script>
